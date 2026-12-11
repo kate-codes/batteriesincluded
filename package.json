@@ -1,8 +1,9 @@
 {
-    "name": "hello-world-react",
+    "name": "batteriesincluded",
     "version": "0.1.0",
     "private": true,
-    "homepage": "https://kate-codes.github.io/selina-scada",
+    "description": "A sandbox game for building electrical circuits.",
+    "homepage": "https://kate-codes.github.io/batteriesincluded",
     "dependencies": {
         "@emotion/react": "^11.11.0",
         "@emotion/styled": "^11.11.0",
